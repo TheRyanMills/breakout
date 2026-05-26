@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CA6D6A0-6E50-4274-BBC8-7880B1A97AF5}|Game 2 - Breakout.csproj|c:\\users\\rtmil\\godot\\game-2-breakout\\scripts\\ball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CA6D6A0-6E50-4274-BBC8-7880B1A97AF5}|Game 2 - Breakout.csproj|solutionrelative:scripts\\ball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CA6D6A0-6E50-4274-BBC8-7880B1A97AF5}|Game 2 - Breakout.csproj|c:\\users\\rtmil\\godot\\game-2-breakout\\scripts\\brick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CA6D6A0-6E50-4274-BBC8-7880B1A97AF5}|Game 2 - Breakout.csproj|solutionrelative:scripts\\brick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CA6D6A0-6E50-4274-BBC8-7880B1A97AF5}|Game 2 - Breakout.csproj|c:\\users\\rtmil\\godot\\game-2-breakout\\scripts\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CA6D6A0-6E50-4274-BBC8-7880B1A97AF5}|Game 2 - Breakout.csproj|solutionrelative:scripts\\global.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CA6D6A0-6E50-4274-BBC8-7880B1A97AF5}|Game 2 - Breakout.csproj|c:\\users\\rtmil\\godot\\game-2-breakout\\scripts\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CA6D6A0-6E50-4274-BBC8-7880B1A97AF5}|Game 2 - Breakout.csproj|solutionrelative:scripts\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CA6D6A0-6E50-4274-BBC8-7880B1A97AF5}|Game 2 - Breakout.csproj|c:\\users\\rtmil\\godot\\game-2-breakout\\scripts\\paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CA6D6A0-6E50-4274-BBC8-7880B1A97AF5}|Game 2 - Breakout.csproj|solutionrelative:scripts\\paddle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Global.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\scripts\\Global.cs",
+              "RelativeDocumentMoniker": "scripts\\Global.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\scripts\\Global.cs",
+              "RelativeToolTip": "scripts\\Global.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T18:26:35.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\scripts\\Game.cs",
+              "RelativeDocumentMoniker": "scripts\\Game.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\scripts\\Game.cs",
+              "RelativeToolTip": "scripts\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:39:58.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Paddle.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\scripts\\Paddle.cs",
+              "RelativeDocumentMoniker": "scripts\\Paddle.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\scripts\\Paddle.cs",
+              "RelativeToolTip": "scripts\\Paddle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:39:58.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ball.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\scripts\\Ball.cs",
+              "RelativeDocumentMoniker": "scripts\\Ball.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\scripts\\Ball.cs",
+              "RelativeToolTip": "scripts\\Ball.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:39:58.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Brick.cs",
+              "DocumentMoniker": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\scripts\\Brick.cs",
+              "RelativeDocumentMoniker": "scripts\\Brick.cs",
+              "ToolTip": "C:\\Users\\rtmil\\Godot\\game-2-breakout\\scripts\\Brick.cs",
+              "RelativeToolTip": "scripts\\Brick.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T18:19:14.416Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

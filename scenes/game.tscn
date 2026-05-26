@@ -1,0 +1,196 @@
+[gd_scene format=3 uid="uid://cxx7kfyyvbtfo"]
+
+[ext_resource type="Script" uid="uid://cfjqq8ro4ytp8" path="res://scripts/Game.cs" id="1_yqjtg"]
+[ext_resource type="Script" uid="uid://cgtjn6fpjrtlw" path="res://scripts/Paddle.cs" id="2_lnu2h"]
+[ext_resource type="Script" uid="uid://b3uyladcenisc" path="res://scripts/Ball.cs" id="3_lnu2h"]
+[ext_resource type="AudioStream" uid="uid://cjjdw6cv3beqd" path="res://assets/audio/brick_hit.mp3" id="4_lbhrr"]
+[ext_resource type="FontFile" uid="uid://cpoepwy833t64" path="res://assets/PublicPixel-rv0pA.ttf" id="4_p57ef"]
+[ext_resource type="AudioStream" uid="uid://b3j8piahpboi1" path="res://assets/audio/ball_out.mp3" id="5_iywne"]
+[ext_resource type="AudioStream" uid="uid://drahp1hp4oy6w" path="res://assets/audio/level_complete.mp3" id="7_u5sy4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mwb40"]
+size = Vector2(1000, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_80nbo"]
+size = Vector2(50, 750)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e2o6t"]
+size = Vector2(1000, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8cj0n"]
+size = Vector2(150, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uwrxv"]
+size = Vector2(10, 10)
+
+[node name="Game" type="Node2D" unique_id=2084624203]
+script = ExtResource("1_yqjtg")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1947921478]
+offset_right = 1000.0
+offset_bottom = 750.0
+color = Color(0, 0, 0, 1)
+
+[node name="Boundaries" type="StaticBody2D" parent="." unique_id=1173050172]
+collision_layer = 2
+
+[node name="Top" type="CollisionShape2D" parent="Boundaries" unique_id=61290247]
+position = Vector2(500, -25)
+shape = SubResource("RectangleShape2D_mwb40")
+
+[node name="Left" type="CollisionShape2D" parent="Boundaries" unique_id=1750498537]
+position = Vector2(-25, 375)
+shape = SubResource("RectangleShape2D_80nbo")
+
+[node name="Right" type="CollisionShape2D" parent="Boundaries" unique_id=1455419893]
+position = Vector2(1025, 375)
+shape = SubResource("RectangleShape2D_80nbo")
+
+[node name="Bottom" type="Area2D" parent="." unique_id=902008592]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bottom" unique_id=1249929883]
+position = Vector2(500, 775)
+shape = SubResource("RectangleShape2D_e2o6t")
+
+[node name="Paddle" type="StaticBody2D" parent="." unique_id=1034603594]
+position = Vector2(500, 700)
+script = ExtResource("2_lnu2h")
+
+[node name="ColorRect" type="ColorRect" parent="Paddle" unique_id=2004512136]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -10.0
+offset_right = 75.0
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Paddle" unique_id=2077331640]
+shape = SubResource("RectangleShape2D_8cj0n")
+
+[node name="Ball" type="CharacterBody2D" parent="." unique_id=448443407]
+position = Vector2(-100, 375)
+collision_mask = 3
+script = ExtResource("3_lnu2h")
+
+[node name="ColorRect" type="ColorRect" parent="Ball" unique_id=1049766709]
+offset_left = -5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = 5.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ball" unique_id=878951067]
+shape = SubResource("RectangleShape2D_uwrxv")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=727374718]
+
+[node name="LevelLabel" type="Label" parent="HUD" unique_id=1018430609]
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 250.0
+offset_bottom = 50.0
+theme_override_fonts/font = ExtResource("4_p57ef")
+theme_override_font_sizes/font_size = 30
+text = "Level 1"
+
+[node name="ScoreLabel" type="Label" parent="HUD" unique_id=1884546189]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -15.0
+offset_top = 20.0
+offset_right = 15.0
+offset_bottom = 50.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("4_p57ef")
+theme_override_font_sizes/font_size = 30
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LivesLabel" type="Label" parent="HUD" unique_id=1933600665]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -250.0
+offset_top = 20.0
+offset_right = -40.0
+offset_bottom = 50.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("4_p57ef")
+theme_override_font_sizes/font_size = 30
+text = "Lives 3"
+horizontal_alignment = 2
+
+[node name="LevelCompleteLabel" type="Label" parent="HUD" unique_id=1117805031]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -225.0
+offset_top = -51.5
+offset_right = 225.0
+offset_bottom = 51.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_p57ef")
+theme_override_font_sizes/font_size = 50
+text = "Level
+Complete!"
+horizontal_alignment = 1
+
+[node name="GameOverLabel" type="Label" parent="HUD" unique_id=136184384]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -51.5
+offset_right = 100.0
+offset_bottom = 51.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_p57ef")
+theme_override_font_sizes/font_size = 50
+text = "Game
+Over"
+horizontal_alignment = 1
+
+[node name="GraceTimer" type="Timer" parent="." unique_id=620813832]
+one_shot = true
+
+[node name="LevelCompleteTimer" type="Timer" parent="." unique_id=90811429]
+wait_time = 5.0
+one_shot = true
+
+[node name="BallSpeedUpTimer" type="Timer" parent="." unique_id=1110897658]
+wait_time = 0.5
+
+[node name="BrickHitSound" type="AudioStreamPlayer2D" parent="." unique_id=2019826178]
+stream = ExtResource("4_lbhrr")
+pitch_scale = 0.8
+max_polyphony = 10
+
+[node name="BoundaryHitSound" type="AudioStreamPlayer2D" parent="." unique_id=1075779338]
+stream = ExtResource("4_lbhrr")
+pitch_scale = 0.6
+
+[node name="BallOutSound" type="AudioStreamPlayer2D" parent="." unique_id=896127867]
+stream = ExtResource("5_iywne")
+pitch_scale = 0.8
+
+[node name="LevelCompleteSound" type="AudioStreamPlayer2D" parent="." unique_id=755458531]
+stream = ExtResource("7_u5sy4")
+
+[connection signal="body_entered" from="Bottom" to="." method="OnBottomBodyEntered"]
+[connection signal="timeout" from="GraceTimer" to="." method="OnGraceTimerTimeout"]
+[connection signal="timeout" from="LevelCompleteTimer" to="." method="OnLevelCompleteTimeout"]
+[connection signal="timeout" from="BallSpeedUpTimer" to="Ball" method="OnBallSpeedUpTimerTimeout"]
